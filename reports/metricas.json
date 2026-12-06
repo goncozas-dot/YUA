@@ -1,0 +1,40 @@
+{
+  "prioridad": {
+    "accuracy": 0.9017,
+    "f1_macro": 0.8797,
+    "recall_alta": 0.9513,
+    "matriz_confusion": {
+      "labels": [
+        "Alta",
+        "Baja",
+        "Media"
+      ],
+      "valores": [
+        [
+          664,
+          0,
+          34
+        ],
+        [
+          1,
+          141,
+          19
+        ],
+        [
+          41,
+          23,
+          277
+        ]
+      ]
+    }
+  },
+  "tiempo_atencion": {
+    "mae_dias": 1.231,
+    "r2": 0.9522
+  },
+  "riesgo_error": {
+    "roc_auc": 0.6677,
+    "f1": 0.6291,
+    "recall": 0.615
+  }
+}

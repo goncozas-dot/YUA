@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "API (FastAPI)", "type": "debugpy", "request": "launch", "module": "uvicorn",
+      "args": ["src.api:app", "--reload"], "jinja": true },
+    { "name": "Entrenar modelos", "type": "debugpy", "request": "launch", "module": "src.entrenar" },
+    { "name": "Ranking de CVs", "type": "debugpy", "request": "launch", "module": "src.cv_ranker" }
+  ]
+}
